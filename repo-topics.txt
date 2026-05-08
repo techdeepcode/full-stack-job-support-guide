@@ -1,0 +1,15 @@
+full-stack
+react
+nodejs
+nextjs
+angular
+typescript
+postgresql
+it-job-support
+real-time-support
+javascript
+mongodb
+graphql
+docker
+web-development
+remote-support
